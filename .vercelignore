@@ -1,0 +1,10 @@
+.claude
+exports
+*.py
+README.md
+brand-guide.html
+assets/_raw
+assets/images/geradas
+assets/images/fundos/_raw
+assets/images/*.png
+*.mjs

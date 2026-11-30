@@ -1,0 +1,40 @@
+/* AcessFlow — design tokens (extraídos do Figma "IDENTIDADE VISUAL ACESSFLOW") */
+:root{
+  /* Cores da paleta oficial */
+  --af-preto:#061210;        /* fundo principal */
+  --af-verde:#027E54;        /* verde institucional */
+  --af-verde-neon:#03E497;   /* verde de destaque / acesso liberado */
+  --af-verde-medio:#02BB7C;  /* topo do degradê do símbolo */
+  --af-cinza:#D9D9D9;        /* neutro claro */
+  --af-branco:#FFFFFF;
+  /* Apoio (derivados das peças: painéis do slide de tipografia) */
+  --af-superficie:#0B201C;
+  --af-superficie-2:#10302A;
+  --af-borda:rgba(3,228,151,.14);
+  --af-texto-suave:rgba(255,255,255,.64);
+
+  /* Degradês oficiais */
+  --af-grad-neon:linear-gradient(90deg,#03E497 0%,#027E54 100%);
+  --af-grad-escuro:linear-gradient(90deg,#061210 0%,#027E54 100%);
+  --af-grad-simbolo:linear-gradient(180deg,#02BB7C 0%,#03E497 100%);
+  --af-glow:0 0 60px rgba(3,228,151,.35);
+
+  /* Tipografia — Blauer Nue (17 pesos, não há Bold reto: usar Semibold 600 ou Extrabold 800) */
+  --af-font:'Blauer Nue',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --af-fs-display:clamp(48px,7vw,112px);
+  --af-fs-h1:clamp(40px,5vw,72px);
+  --af-fs-h2:clamp(30px,3.6vw,52px);
+  --af-fs-h3:clamp(22px,2.2vw,30px);
+  --af-fs-body:18px;
+  --af-fs-small:14px;
+  --af-lh-tight:1.05;
+  --af-lh-body:1.55;
+  --af-tracking-title:-0.01em;
+
+  /* Forma — cantos arredondados suaves como nos módulos do "A" */
+  --af-radius-sm:8px;
+  --af-radius:16px;
+  --af-radius-lg:28px;
+  --af-container:1200px;
+  --af-gutter:clamp(16px,4vw,40px);
+}

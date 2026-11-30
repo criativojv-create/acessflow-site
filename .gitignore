@@ -1,0 +1,15 @@
+# deploy e ferramentas locais
+.vercel
+.claude
+.DS_Store
+_cap.html
+_t.html
+# rascunhos, exports do Figma e scripts de trabalho
+exports/
+*.py
+*.mjs
+# originais e imagens geradas que o site não usa
+assets/_raw/
+assets/images/geradas/
+assets/images/fundos/_raw/
+assets/images/*.png
